@@ -1,0 +1,3 @@
+# Install only what you need for the provider you use:
+anthropic>=0.49.0   # --provider anthropic
+ollama>=0.6.0       # --provider ollama (web_search/web_fetch need >=0.6)
